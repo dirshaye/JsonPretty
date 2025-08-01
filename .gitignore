@@ -1,0 +1,21 @@
+# Binaries
+jsonpretty
+jsonpretty.exe
+jsonpretty-*
+
+# Test files
+*.tmp
+test-*
+
+# Go build cache
+.cache/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
